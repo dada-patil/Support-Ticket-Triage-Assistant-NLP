@@ -1,0 +1,1 @@
+{"category": {"accuracy": 1.0, "classes": ["Account", "Billing", "Delivery", "General", "Technical"]}, "priority": {"accuracy": 0.9296, "classes": ["High", "Low", "Medium"]}}
